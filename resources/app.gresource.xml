@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/io/github/pixelsteam_studio">
+    <file alias="style.css">../src/style.css</file>
+  </gresource>
+</gresources>

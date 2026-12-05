@@ -1,0 +1,124 @@
+.viewer-frame {
+    background-color: #16181d;
+    border-radius: 12px;
+    border: 1px solid alpha(@borders, 0.7);
+}
+
+.hud-pill {
+    background-color: rgba(18, 20, 26, 0.82);
+    color: #f3f5f8;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.82em;
+    font-weight: 600;
+}
+
+.hud-pill-accent {
+    border-color: rgba(88, 178, 255, 0.45);
+    color: #b8e1ff;
+}
+
+.hud-pill-warn {
+    border-color: rgba(255, 190, 85, 0.55);
+    color: #ffd791;
+}
+
+.hud-toolbar {
+    background-color: rgba(18, 20, 26, 0.84);
+    color: #f3f5f8;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    padding: 2px 6px;
+}
+
+.hud-toolbar button {
+    color: #f3f5f8;
+    min-height: 26px;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.hud-toolbar button:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.view-option-row {
+    background-color: @card_bg_color;
+    border: 1px solid alpha(@borders, 0.65);
+    border-radius: 12px;
+    padding: 6px 10px;
+}
+
+.config-card {
+    background-color: @card_bg_color;
+    border: 1px solid alpha(@borders, 0.65);
+    border-radius: 12px;
+    padding: 12px 14px;
+}
+
+.sidebar-panel {
+    background-color: @sidebar_bg_color;
+    border-right: 1px solid alpha(@borders, 0.65);
+}
+
+.chip-btn {
+    padding: 1px 7px;
+    min-height: 24px;
+    font-size: 0.8em;
+}
+
+.status-pill {
+    background-color: alpha(@accent_bg_color, 0.16);
+    color: @accent_color;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 0.78em;
+    font-weight: 600;
+}
+
+.queue-badge {
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 0.75em;
+    font-weight: 700;
+}
+
+.badge-neutral {
+    background-color: alpha(@window_fg_color, 0.08);
+    color: alpha(@window_fg_color, 0.75);
+}
+
+.badge-saved {
+    background-color: rgba(46, 194, 126, 0.18);
+    color: #26a269;
+}
+
+.badge-warn {
+    background-color: rgba(245, 194, 17, 0.22);
+    color: #c68600;
+}
+
+.badge-err {
+    background-color: rgba(224, 27, 36, 0.18);
+    color: #c01c28;
+}
+
+.header-stats-pill {
+    background-color: alpha(@window_fg_color, 0.07);
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 0.82em;
+}
+
+.save-path-entry {
+    font-size: 0.86em;
+}
+
+.recent-paths-list {
+    background: transparent;
+}
+
+.recent-paths-list row {
+    border-radius: 6px;
+}
